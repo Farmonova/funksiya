@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hodisa + Funksiya</title>
+    <style>
+        button{
+            text-align: center;
+            align-items: center;
+            width: 100px;
+            border-radius: 3px;
+            border: solid black;
+        }
+    </style>
+</head>
+<body>
+     <button onclick="oq()" id="tugma1" style="display: none;">Oq</button>
+     <button onclick="qora()" id="tugma2">Qora</button>
+
+     <script>
+        let tugma1= document.getElementById('tugma1')
+        let tugma2= document.getElementBy9('tugma2')
+
+        function oq(){
+            document.body.style.backgroundColor='#fff'
+            tugma1.style.display= 'none'
+            tugma2.style.display= 'block'
+        }
+
+        function qora(){
+            document.body.style.backgroundColor='#000'
+
+            tugma2.style.display= 'none'
+            tugma1.style.display= 'block'
+        }
+     </script>
+</body>
+</html>
